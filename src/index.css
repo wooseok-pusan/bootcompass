@@ -1,0 +1,46 @@
+@import "tailwindcss";
+
+@theme {
+  --color-pnu-50: #eff5fb;
+  --color-pnu-100: #dbe8f6;
+  --color-pnu-200: #b9d1ec;
+  --color-pnu-300: #8db2dd;
+  --color-pnu-400: #5c8fc9;
+  --color-pnu-500: #2d70b3;
+  --color-pnu-600: #115ca6;
+  --color-pnu-700: #004c97;
+  --color-pnu-800: #003e7d;
+  --color-pnu-900: #002f61;
+  --font-sans: "Pretendard Variable", Pretendard, -apple-system, BlinkMacSystemFont, "Apple SD Gothic Neo", "Noto Sans KR", "Malgun Gothic", sans-serif;
+}
+
+html { -webkit-text-size-adjust: 100%; }
+body {
+  font-family: var(--font-sans);
+  background-color: #f7f8fa;
+  color: #0f172a;
+  font-feature-settings: "tnum" 0;
+  word-break: keep-all;
+  overflow-wrap: anywhere;
+}
+::selection { background: #cfe1f5; }
+
+.tnum { font-variant-numeric: tabular-nums; }
+
+/* 조용한 각주 접힘 화살표 회전 */
+details[open] > summary .rotate-180 { transform: rotate(180deg); }
+
+/* 얇은 스크롤바 */
+.thin-scroll::-webkit-scrollbar { height: 6px; width: 6px; }
+.thin-scroll::-webkit-scrollbar-thumb { background: #cbd5e1; border-radius: 9999px; }
+
+details > summary { list-style: none; cursor: pointer; }
+details > summary::-webkit-details-marker { display: none; }
+
+input[type="checkbox"].bc-check {
+  accent-color: #004c97;
+}
+
+@media print {
+  .no-print { display: none !important; }
+}

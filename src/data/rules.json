@@ -1,0 +1,3059 @@
+{
+ "meta": {
+  "name": "부트캠프 이수 나침반",
+  "engName": "BootCompass",
+  "version": "0.1.0-prototype",
+  "asOf": "2026-12-22",
+  "asOfNote": "2026-12-21 배포 사업설명 자료(PPT 21장·브로슈어 16쪽)와 2026-12-22 접수 사이트(swcss.pusan.ac.kr) 확인 내용 기준. 2026학년도 2학기·겨울계절학기까지의 공식 자료만 포함합니다.",
+  "officialNotice": "이 도구는 학생 자가진단용입니다. 최종 이수 자격 및 장학금 사정은 사업단 학사 시스템의 공식 기록을 기준으로 합니다.",
+  "disclaimer": "BootCompass는 부산대학교 AI융합교육원의 공식 도구가 아닙니다. 공식 자료에 없는 내용은 추측하지 않으며, 확인되지 않은 사항은 사업단 문의처로 안내합니다.",
+  "primaryContact": {
+   "team": "AI융합교육원 (산업AI팀 · 공모전 문의)",
+   "phone": "051-510-1526",
+   "email": "gahyun929@pusan.ac.kr"
+  },
+  "homepage": "swedu.pusan.ac.kr",
+  "contest": {
+   "name": "부트캠프 참여학생 AI 아이디어 공모전",
+   "period": "2026-12-28 ~ 2027-01-17",
+   "url": "https://swcss.pusan.ac.kr/bootcamp/15"
+  }
+ },
+ "departments": [
+  {
+   "id": "cse",
+   "name": "정보컴퓨터공학부",
+   "detail": "컴퓨터공학전공",
+   "eligibleTracks": [
+    "cloud",
+    "physical",
+    "genai",
+    "xr",
+    "security",
+    "convergence"
+   ],
+   "note": "코어 AI 5개 세부 트랙과 전공 무관 '융합 AI'를 선택할 수 있습니다. 산업 AI는 산업공학과 대상입니다.",
+   "refs": [
+    "ppt-13-1",
+    "broc-10-1",
+    "site-planner-1"
+   ]
+  },
+  {
+   "id": "ai",
+   "name": "인공지능전공",
+   "detail": "",
+   "eligibleTracks": [
+    "cloud",
+    "physical",
+    "genai",
+    "xr",
+    "security",
+    "convergence"
+   ],
+   "note": "코어 AI 5개 세부 트랙과 전공 무관 '융합 AI'를 선택할 수 있습니다. 산업 AI는 산업공학과 대상입니다.",
+   "refs": [
+    "ppt-13-1",
+    "broc-10-1",
+    "site-planner-1"
+   ]
+  },
+  {
+   "id": "ie",
+   "name": "산업공학과",
+   "detail": "",
+   "eligibleTracks": [
+    "industrial",
+    "convergence"
+   ],
+   "note": "산업 AI 트랙과 전공 무관 '융합 AI' 트랙을 선택할 수 있습니다.",
+   "refs": [
+    "ppt-13-1",
+    "broc-10-1",
+    "site-planner-1"
+   ]
+  },
+  {
+   "id": "ee",
+   "name": "전자공학과",
+   "detail": "",
+   "eligibleTracks": [
+    "convergence"
+   ],
+   "note": "코어 AI(정보컴퓨터공학부·인공지능전공 대상)와 산업 AI(산업공학과 대상)의 이수 대상이 아닙니다. 전공 무관 '융합 AI' 트랙만 선택할 수 있습니다.",
+   "refs": [
+    "ppt-13-1",
+    "broc-10-1",
+    "site-planner-1"
+   ]
+  },
+  {
+   "id": "other",
+   "name": "기타 학과",
+   "detail": "위 학과 외",
+   "eligibleTracks": [
+    "convergence"
+   ],
+   "note": "코어 AI·산업 AI의 이수 대상 학과가 아니므로 전공 무관 '융합 AI' 트랙만 선택할 수 있습니다.",
+   "refs": [
+    "ppt-13-1",
+    "broc-10-1",
+    "site-planner-1"
+   ]
+  }
+ ],
+ "courses": [
+  {
+   "id": "c_intro_ai",
+   "name": "인공지능개론",
+   "aliases": [
+    "인공지능 개론"
+   ]
+  },
+  {
+   "id": "c_intro_prog",
+   "name": "AI프로그래밍",
+   "aliases": [
+    "AI 프로그래밍",
+    "에이아이 프로그래밍"
+   ]
+  },
+  {
+   "id": "c_sprint",
+   "name": "AI 스프린트 PBL",
+   "aliases": [
+    "AI스프린트PBL",
+    "NAVER CONNECT AI 스프린트 PBL",
+    "네이버커넥트 AI 스프린트 PBL"
+   ]
+  },
+  {
+   "id": "c_algo",
+   "name": "컴퓨터알고리즘",
+   "aliases": [
+    "컴퓨터 알고리즘"
+   ]
+  },
+  {
+   "id": "c_net",
+   "name": "컴퓨터네트워크",
+   "aliases": [
+    "컴퓨터 네트워크"
+   ]
+  },
+  {
+   "id": "c_ml",
+   "name": "머신러닝",
+   "aliases": [
+    "머신 러닝"
+   ]
+  },
+  {
+   "id": "c_dm",
+   "name": "데이터마이닝",
+   "aliases": [
+    "데이터 마이닝"
+   ]
+  },
+  {
+   "id": "c_vis",
+   "name": "시각컴퓨팅",
+   "aliases": [
+    "시각 컴퓨팅"
+   ]
+  },
+  {
+   "id": "c_rl",
+   "name": "강화학습개론",
+   "aliases": [
+    "강화학습 개론"
+   ]
+  },
+  {
+   "id": "c_dlp",
+   "name": "딥러닝프로그래밍",
+   "aliases": [
+    "딥러닝 프로그래밍"
+   ]
+  },
+  {
+   "id": "c_sec",
+   "name": "정보보안",
+   "aliases": []
+  },
+  {
+   "id": "c_emb",
+   "name": "임베디드시스템설계및실험",
+   "aliases": [
+    "임베디드 시스템 설계 및 실험",
+    "임베디드 시스템 설계및실험"
+   ]
+  },
+  {
+   "id": "c_cloud",
+   "name": "클라우드컴퓨팅",
+   "aliases": [
+    "클라우드 컴퓨팅"
+   ]
+  },
+  {
+   "id": "c_iot",
+   "name": "지능형IoT플랫폼",
+   "aliases": [
+    "지능형 IoT 플랫폼",
+    "지능형 IoT플랫폼"
+   ]
+  },
+  {
+   "id": "c_quantum",
+   "name": "양자컴퓨팅및정보의기초",
+   "aliases": [
+    "양자컴퓨팅 및 정보의 기초"
+   ]
+  },
+  {
+   "id": "c_iot2",
+   "name": "사물인터넷",
+   "aliases": [
+    "사물 인터넷"
+   ]
+  },
+  {
+   "id": "c_gda",
+   "name": "그래프데이터분석",
+   "aliases": [
+    "그래프 데이터 분석"
+   ]
+  },
+  {
+   "id": "c_genmodel",
+   "name": "생성모델",
+   "aliases": [
+    "생성 모델"
+   ]
+  },
+  {
+   "id": "c_nlp",
+   "name": "자연어처리",
+   "aliases": [
+    "자연어 처리"
+   ]
+  },
+  {
+   "id": "c_mm",
+   "name": "멀티모달딥러닝",
+   "aliases": [
+    "멀티모달 딥러닝"
+   ]
+  },
+  {
+   "id": "c_capstone",
+   "name": "캡스톤디자인",
+   "aliases": [
+    "캡스톤 디자인"
+   ]
+  },
+  {
+   "id": "c_cg",
+   "name": "컴퓨터그래픽스",
+   "aliases": [
+    "컴퓨터 그래픽스"
+   ]
+  },
+  {
+   "id": "c_vr",
+   "name": "가상현실개론",
+   "aliases": [
+    "가상현실 개론"
+   ]
+  },
+  {
+   "id": "c_hci",
+   "name": "인간컴퓨터상호작용",
+   "aliases": [
+    "인간 컴퓨터 상호작용"
+   ]
+  },
+  {
+   "id": "c_netsec",
+   "name": "네트워크보안",
+   "aliases": [
+    "네트워크 보안"
+   ]
+  },
+  {
+   "id": "c_block",
+   "name": "블록체인",
+   "aliases": []
+  },
+  {
+   "id": "c_aisec",
+   "name": "인공지능보안",
+   "aliases": [
+    "인공지능 보안"
+   ]
+  },
+  {
+   "id": "c_mob",
+   "name": "모빌리티보안",
+   "aliases": [
+    "모빌리티 보안"
+   ]
+  },
+  {
+   "id": "c_dl_pbl",
+   "name": "딥러닝 PBL",
+   "aliases": [
+    "딥러닝PBL",
+    "NVIDIA 딥러닝 PBL",
+    "NVIDIA 딥러닝PBL"
+   ]
+  },
+  {
+   "id": "c_cloud_pbl",
+   "name": "클라우드 AI PBL",
+   "aliases": [
+    "클라우드AI PBL",
+    "클라우드 AI PBL"
+   ]
+  },
+  {
+   "id": "c_ond_pbl",
+   "name": "온디바이스 AI PBL",
+   "aliases": [
+    "온디바이스AI PBL"
+   ]
+  },
+  {
+   "id": "c_robot_pbl",
+   "name": "로보틱스 AI PBL",
+   "aliases": [
+    "로보틱스AI PBL"
+   ]
+  },
+  {
+   "id": "c_gen_pbl",
+   "name": "생성형 AI PBL",
+   "aliases": [
+    "생성형AI PBL"
+   ]
+  },
+  {
+   "id": "c_xr_pbl",
+   "name": "XR PBL",
+   "aliases": []
+  },
+  {
+   "id": "c_sec_pbl",
+   "name": "AI융합보안 PBL",
+   "aliases": [
+    "AI융합보안PBL"
+   ]
+  },
+  {
+   "id": "c_ind_pbl",
+   "name": "산업 AI PBL",
+   "aliases": [
+    "산업AI PBL"
+   ]
+  },
+  {
+   "id": "c_ind_intro",
+   "name": "산업데이터과학",
+   "aliases": [
+    "산업 데이터과학"
+   ]
+  },
+  {
+   "id": "c_mfg",
+   "name": "제조공학",
+   "aliases": []
+  },
+  {
+   "id": "c_ops",
+   "name": "생산운영관리",
+   "aliases": [
+    "생산 운영관리"
+   ]
+  },
+  {
+   "id": "c_qm",
+   "name": "품질경영",
+   "aliases": []
+  },
+  {
+   "id": "c_scm",
+   "name": "공급사슬관리",
+   "aliases": [
+    "공급사슬 관리"
+   ]
+  },
+  {
+   "id": "c_smart",
+   "name": "스마트제조",
+   "aliases": []
+  },
+  {
+   "id": "c_dl",
+   "name": "딥러닝",
+   "aliases": []
+  },
+  {
+   "id": "c_conv_ai",
+   "name": "AI활용지역사회문제해결",
+   "aliases": [
+    "교양 AI활용지역사회문제해결",
+    "AI 활용 지역사회 문제해결"
+   ]
+  },
+  {
+   "id": "c_da_pbl",
+   "name": "데이터분석 PBL",
+   "aliases": [
+    "데이터분석PBL"
+   ]
+  }
+ ],
+ "tracks": [
+  {
+   "id": "cloud",
+   "name": "클라우드 AI",
+   "group": "core",
+   "groupName": "코어 AI",
+   "audience": "정보컴퓨터공학부·인공지능전공 대상",
+   "eligibleDepts": [
+    "cse",
+    "ai"
+   ],
+   "audienceRefs": [
+    "ppt-6-1",
+    "ppt-13-1",
+    "site-planner-1"
+   ],
+   "curriculum": [
+    {
+     "courseId": "c_intro_ai",
+     "cat": "intro_course",
+     "catLabel": "초급 교과형",
+     "type": "교과형",
+     "semester": "정컴 3-2 · 인공지능전공 2-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_intro_prog",
+     "cat": "intro_course",
+     "catLabel": "초급 교과형",
+     "type": "교과형",
+     "semester": "2-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_sprint",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "공통",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_algo",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "3-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_net",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "3-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_ml",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "4-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_dm",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "4-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_emb",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "3학년",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": "PPT 13쪽 이수체계도에서 파랑색(PBL 운영 교과목)으로 표기"
+    },
+    {
+     "courseId": "c_cloud",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "4-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_iot",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "공통",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": "PPT 13쪽 이수체계도에서 파랑색(PBL 운영 교과목)으로 표기"
+    },
+    {
+     "courseId": "c_quantum",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "4-2",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_dl_pbl",
+     "cat": "mid_immersion",
+     "catLabel": "중급 몰입형",
+     "type": "몰입형",
+     "semester": "몰입형 3/4학년",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_cloud_pbl",
+     "cat": "adv_immersion",
+     "catLabel": "고급 몰입형",
+     "type": "몰입형",
+     "semester": "몰입형 3/4학년",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "physical",
+   "name": "피지컬 AI",
+   "group": "core",
+   "groupName": "코어 AI",
+   "audience": "정보컴퓨터공학부·인공지능전공 대상",
+   "eligibleDepts": [
+    "cse",
+    "ai"
+   ],
+   "audienceRefs": [
+    "ppt-6-1",
+    "ppt-13-1",
+    "site-planner-1"
+   ],
+   "curriculum": [
+    {
+     "courseId": "c_intro_ai",
+     "cat": "intro_course",
+     "catLabel": "초급 교과형",
+     "type": "교과형",
+     "semester": "정컴 3-2 · 인공지능전공 2-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_intro_prog",
+     "cat": "intro_course",
+     "catLabel": "초급 교과형",
+     "type": "교과형",
+     "semester": "2-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_sprint",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "공통",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_algo",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "3-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_net",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "3-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_ml",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "4-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_dm",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "4-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_rl",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "4-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": false,
+     "note": "고급 교과형: 접수 사이트 기준(브로슈어 피지컬 AI 행에는 4-2 강화학습개론 표기)"
+    },
+    {
+     "courseId": "c_emb",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "3학년",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": false,
+     "note": "접수 사이트 이수 가이드의 피지컬 AI 고급 교과형에 표시"
+    },
+    {
+     "courseId": "c_iot",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "공통",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": false,
+     "note": "접수 사이트 이수 가이드의 피지컬 AI 고급 교과형에 표시"
+    },
+    {
+     "courseId": "c_iot2",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "4-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_dl_pbl",
+     "cat": "mid_immersion",
+     "catLabel": "중급 몰입형",
+     "type": "몰입형",
+     "semester": "몰입형 3/4학년",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_ond_pbl",
+     "cat": "adv_immersion",
+     "catLabel": "고급 몰입형",
+     "type": "몰입형",
+     "semester": "몰입형 3/4학년",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_robot_pbl",
+     "cat": "adv_immersion",
+     "catLabel": "고급 몰입형",
+     "type": "몰입형",
+     "semester": "몰입형 3/4학년",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "genai",
+   "name": "생성형 AI",
+   "group": "core",
+   "groupName": "코어 AI",
+   "audience": "정보컴퓨터공학부·인공지능전공 대상",
+   "eligibleDepts": [
+    "cse",
+    "ai"
+   ],
+   "audienceRefs": [
+    "ppt-6-1",
+    "ppt-13-1",
+    "site-planner-1"
+   ],
+   "curriculum": [
+    {
+     "courseId": "c_intro_ai",
+     "cat": "intro_course",
+     "catLabel": "초급 교과형",
+     "type": "교과형",
+     "semester": "정컴 3-2 · 인공지능전공 2-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_intro_prog",
+     "cat": "intro_course",
+     "catLabel": "초급 교과형",
+     "type": "교과형",
+     "semester": "2-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_sprint",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "공통",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_algo",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "3-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_ml",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "4-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": false,
+     "note": "접수 사이트 이수 가이드의 생성형 AI 중급 교과형에 표시"
+    },
+    {
+     "courseId": "c_dm",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "3-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_vis",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "4-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_rl",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "4-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_gda",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "3학년",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_genmodel",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "4-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_nlp",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "4-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_mm",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "4-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_capstone",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "공통",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_dl_pbl",
+     "cat": "mid_immersion",
+     "catLabel": "중급 몰입형",
+     "type": "몰입형",
+     "semester": "몰입형 3/4학년",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_gen_pbl",
+     "cat": "adv_immersion",
+     "catLabel": "고급 몰입형",
+     "type": "몰입형",
+     "semester": "몰입형 3/4학년",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "xr",
+   "name": "XR/공간컴퓨팅",
+   "group": "core",
+   "groupName": "코어 AI",
+   "audience": "정보컴퓨터공학부·인공지능전공 대상",
+   "eligibleDepts": [
+    "cse",
+    "ai"
+   ],
+   "audienceRefs": [
+    "ppt-6-1",
+    "ppt-13-1",
+    "site-planner-1"
+   ],
+   "curriculum": [
+    {
+     "courseId": "c_intro_ai",
+     "cat": "intro_course",
+     "catLabel": "초급 교과형",
+     "type": "교과형",
+     "semester": "정컴 3-2 · 인공지능전공 2-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_intro_prog",
+     "cat": "intro_course",
+     "catLabel": "초급 교과형",
+     "type": "교과형",
+     "semester": "2-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_sprint",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "공통",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_algo",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "3-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": false,
+     "note": "접수 사이트 이수 가이드의 XR/공간컴퓨팅 중급 교과형에 표시"
+    },
+    {
+     "courseId": "c_ml",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "3-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_dm",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "3-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_vis",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "4-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_dlp",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "3-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_cg",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "3학년",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_vr",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "4-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_hci",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "4-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_capstone",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "공통",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_dl_pbl",
+     "cat": "mid_immersion",
+     "catLabel": "중급 몰입형",
+     "type": "몰입형",
+     "semester": "몰입형 3/4학년",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_xr_pbl",
+     "cat": "adv_immersion",
+     "catLabel": "고급 몰입형",
+     "type": "몰입형",
+     "semester": "몰입형 3/4학년",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "security",
+   "name": "AI융합보안",
+   "group": "core",
+   "groupName": "코어 AI",
+   "audience": "정보컴퓨터공학부·인공지능전공 대상",
+   "eligibleDepts": [
+    "cse",
+    "ai"
+   ],
+   "audienceRefs": [
+    "ppt-6-1",
+    "ppt-13-1",
+    "site-planner-1"
+   ],
+   "curriculum": [
+    {
+     "courseId": "c_intro_ai",
+     "cat": "intro_course",
+     "catLabel": "초급 교과형",
+     "type": "교과형",
+     "semester": "정컴 3-2 · 인공지능전공 2-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_intro_prog",
+     "cat": "intro_course",
+     "catLabel": "초급 교과형",
+     "type": "교과형",
+     "semester": "2-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_sprint",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "공통",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_algo",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "3-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_ml",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "4-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_dm",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "4-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_sec",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "3-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_netsec",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "3학년",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_block",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "4-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_aisec",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "4-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_mob",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "4-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_capstone",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "공통",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_dl_pbl",
+     "cat": "mid_immersion",
+     "catLabel": "중급 몰입형",
+     "type": "몰입형",
+     "semester": "몰입형 3/4학년",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_sec_pbl",
+     "cat": "adv_immersion",
+     "catLabel": "고급 몰입형",
+     "type": "몰입형",
+     "semester": "몰입형 3/4학년",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "industrial",
+   "name": "산업 AI",
+   "group": "industry",
+   "groupName": "산업 AI",
+   "audience": "산업공학과 대상",
+   "eligibleDepts": [
+    "ie"
+   ],
+   "audienceRefs": [
+    "ppt-6-1",
+    "ppt-13-1",
+    "site-planner-1"
+   ],
+   "curriculum": [
+    {
+     "courseId": "c_ind_intro",
+     "cat": "intro_course",
+     "catLabel": "초급 교과형",
+     "type": "교과형",
+     "semester": "2-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_intro_ai",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "3-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_sprint",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "사이트 기준",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": false,
+     "note": "접수 사이트 이수 가이드의 산업 AI 중급 교과형에 표시(브로슈어 표에는 미표기)"
+    },
+    {
+     "courseId": "c_dm",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "3-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_mfg",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "2-1",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_ops",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "2-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_qm",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "3-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_rl",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "4-2",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_scm",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "3학년",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_smart",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "4-1",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_dl",
+     "cat": "adv_course",
+     "catLabel": "고급 교과형",
+     "type": "교과형",
+     "semester": "4-1",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_dl_pbl",
+     "cat": "mid_immersion",
+     "catLabel": "중급 몰입형",
+     "type": "몰입형",
+     "semester": "몰입형 3/4학년",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_ind_pbl",
+     "cat": "adv_immersion",
+     "catLabel": "고급 몰입형",
+     "type": "몰입형",
+     "semester": "몰입형 3/4학년",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    }
+   ]
+  },
+  {
+   "id": "convergence",
+   "name": "융합 AI",
+   "group": "convergence",
+   "groupName": "융합 AI",
+   "audience": "전공 무관 대상",
+   "eligibleDepts": [
+    "cse",
+    "ai",
+    "ie",
+    "ee",
+    "other"
+   ],
+   "audienceRefs": [
+    "ppt-6-1",
+    "ppt-13-1",
+    "site-planner-1"
+   ],
+   "curriculum": [
+    {
+     "courseId": "c_dm",
+     "cat": "intro_course",
+     "catLabel": "초급 교과형",
+     "type": "교과형",
+     "semester": "2-4학년",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_conv_ai",
+     "cat": "intro_course",
+     "catLabel": "초급 교과형",
+     "type": "교과형",
+     "semester": "2-4학년 (교양)",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_sprint",
+     "cat": "mid_course",
+     "catLabel": "중급 교과형",
+     "type": "교과형",
+     "semester": "사이트 기준",
+     "pbl": true,
+     "inSite": true,
+     "inPrint": false,
+     "note": "접수 사이트 이수 가이드의 융합 AI 중급 교과형에 표시(브로슈어 표에는 미표기)"
+    },
+    {
+     "courseId": "c_dl_pbl",
+     "cat": "mid_immersion",
+     "catLabel": "중급 몰입형",
+     "type": "몰입형",
+     "semester": "몰입형 3/4학년",
+     "pbl": false,
+     "inSite": true,
+     "inPrint": true,
+     "note": ""
+    },
+    {
+     "courseId": "c_da_pbl",
+     "cat": "mid_immersion",
+     "catLabel": "중급 몰입형",
+     "type": "몰입형",
+     "semester": "몰입형 3/4학년",
+     "pbl": true,
+     "inSite": false,
+     "inPrint": true,
+     "note": "PPT 13쪽·브로슈어 10쪽에만 표기(접수 사이트 2026-12-22 미표시)"
+    }
+   ]
+  }
+ ],
+ "offerings": {
+  "c_dl_pbl": {
+   "mode": "몰입형",
+   "recent": "2026학년도 여름계절학기 모집 카드 — 모든 전공 해당 · 몰입형 · 중급, 교육대상 2~4학년 재학생, 모집 45명, 신청 2026-05-28~06-04(마감)",
+   "semester": "몰입형 3/4학년 편성 (브로슈어 10쪽)",
+   "nextTerm": "2027학년도 모집 계획은 공식 자료에 없음(공고 전) — 최근 모집 공고 기준 안내",
+   "eligibility": {
+    "type": "allDepts",
+    "text": "모든 전공 해당 · 2~4학년 재학생 (2026 여름계절학기 모집 카드 기준)",
+    "refs": [
+     "site-list-1"
+    ],
+    "grades": [
+     2,
+     3,
+     4
+    ]
+   },
+   "refs": [
+    "site-list-1",
+    "ppt-10-1",
+    "ppt-13-2",
+    "broc-10-3"
+   ]
+  },
+  "c_cloud_pbl": {
+   "mode": "몰입형",
+   "recent": "2026학년도 여름계절학기 모집 카드 — 몰입형 · 고급, 인공지능분야 관련 전공 3~4학년 재학생, 모집 40명, 신청 2026-05-19~05-24(마감)",
+   "semester": "몰입형 3/4학년 편성 (브로슈어 10쪽)",
+   "nextTerm": "2027학년도 모집 계획은 공식 자료에 없음(공고 전) — 최근 모집 공고 기준 안내",
+   "eligibility": {
+    "type": "depts",
+    "depts": [
+     "cse",
+     "ai"
+    ],
+    "text": "인공지능분야 관련 전공 3~4학년 재학생 (모집 카드 학과: 컴퓨터공학전공·인공지능전공·디자인테크놀로지전공)",
+    "refs": [
+     "site-list-1"
+    ],
+    "grades": [
+     3,
+     4
+    ]
+   },
+   "refs": [
+    "site-list-1",
+    "ppt-10-1"
+   ]
+  },
+  "c_gen_pbl": {
+   "mode": "몰입형",
+   "recent": "2026학년도 겨울계절학기 — 2026.12.22~2027.01.22(사전교육 12.22~23 13:00~18:00, 본교육 12.28~1.21 대면, 성과공유회 1.22), 30명, 모집 2026.10.14~11.08(마감)",
+   "semester": "몰입형 3/4학년 편성 (브로슈어 10쪽)",
+   "nextTerm": "2027학년도 모집 계획은 공식 자료에 없음(공고 전)",
+   "eligibility": {
+    "type": "depts",
+    "depts": [
+     "cse",
+     "ai"
+    ],
+    "text": "정보컴퓨터공학부 3~4학년 재학생, PCC Lv.1 이상 합격자",
+    "refs": [
+     "ppt-16-1",
+     "broc-9-1"
+    ],
+    "grades": [
+     3,
+     4
+    ]
+   },
+   "refs": [
+    "ppt-16-1",
+    "broc-9-1",
+    "site-list-1"
+   ]
+  },
+  "c_ond_pbl": {
+   "mode": "몰입형",
+   "recent": "2026학년도 겨울계절학기 — 2026.12.29~2027.01.21(대면), NVIDIA DLI 워크숍 2027.01.07~08, 30명, 모집 2026.10.14~11.08(마감)",
+   "semester": "몰입형 3/4학년 편성 (브로슈어 10쪽)",
+   "nextTerm": "2027학년도 모집 계획은 공식 자료에 없음(공고 전)",
+   "eligibility": {
+    "type": "depts",
+    "depts": [
+     "cse",
+     "ai"
+    ],
+    "text": "정보컴퓨터공학부 3~4학년 재학생, PCC Lv.1 이상 합격자",
+    "refs": [
+     "ppt-17-1",
+     "broc-9-2"
+    ],
+    "grades": [
+     3,
+     4
+    ]
+   },
+   "refs": [
+    "ppt-17-1",
+    "broc-9-2",
+    "site-list-1"
+   ]
+  },
+  "c_xr_pbl": {
+   "mode": "몰입형",
+   "recent": null,
+   "semester": "몰입형 3/4학년 편성 (브로슈어 10쪽)",
+   "nextTerm": "모집 공고 자료 없음(공고 전)",
+   "eligibility": {
+    "type": "unknown",
+    "text": "공고 전 — 지원 자격 자료 없음",
+    "refs": [
+     "site-planner-3-xr"
+    ]
+   },
+   "refs": [
+    "site-planner-3-xr"
+   ]
+  },
+  "c_sec_pbl": {
+   "mode": "몰입형",
+   "recent": null,
+   "semester": "몰입형 3/4학년 편성 (브로슈어 10쪽)",
+   "nextTerm": "모집 공고 자료 없음(공고 전)",
+   "eligibility": {
+    "type": "unknown",
+    "text": "공고 전 — 지원 자격 자료 없음",
+    "refs": [
+     "site-planner-3-security"
+    ]
+   },
+   "refs": [
+    "site-planner-3-security"
+   ]
+  },
+  "c_robot_pbl": {
+   "mode": "몰입형",
+   "recent": null,
+   "semester": "몰입형 3/4학년 편성 (브로슈어 10쪽)",
+   "nextTerm": "모집 공고 자료 없음(공고 전)",
+   "eligibility": {
+    "type": "unknown",
+    "text": "공고 전 — 지원 자격 자료 없음",
+    "refs": [
+     "site-planner-3-physical"
+    ]
+   },
+   "refs": [
+    "site-planner-3-physical"
+   ]
+  },
+  "c_ind_pbl": {
+   "mode": "몰입형",
+   "recent": null,
+   "semester": "몰입형 3/4학년 편성 (브로슈어 10쪽)",
+   "nextTerm": "모집 공고 자료 없음(공고 전)",
+   "eligibility": {
+    "type": "unknown",
+    "text": "공고 전 — 지원 자격 자료 없음",
+    "refs": [
+     "site-planner-3-industrial"
+    ]
+   },
+   "refs": [
+    "site-planner-3-industrial"
+   ]
+  },
+  "c_sprint": {
+   "mode": "교과형(계절학기 개설 이력)",
+   "recent": "2026학년도 여름계절학기 모집 카드 — 모든 전공 해당 · 교과형 · 중급, 2~4학년 재학생, 모집 50명, 신청 2026-05-28~06-04(마감). 사이트 이수 가이드에는 '중급 교과형'으로 분류",
+   "semester": "중급형 공통 (브로슈어 10쪽) / 2026 여름계절학기 코스로도 개설(PPT 10쪽)",
+   "nextTerm": "2027학년도 개설 계획은 공식 자료에 없음(공고 전)",
+   "eligibility": {
+    "type": "allDepts",
+    "text": "모든 전공 해당 · 2~4학년 재학생 (2026 여름계절학기 모집 카드 기준)",
+    "refs": [
+     "site-list-1"
+    ],
+    "grades": [
+     2,
+     3,
+     4
+    ]
+   },
+   "refs": [
+    "site-list-1",
+    "ppt-14-3",
+    "broc-11-1",
+    "site-planner-3-cloud"
+   ]
+  }
+ },
+ "models": [
+  {
+   "id": "intro-1",
+   "level": "초급형",
+   "levelKey": "intro",
+   "modelNo": 1,
+   "title": "초급 교과형 1과목",
+   "short": "초급 교과형 1과목 (3학점/45시수)",
+   "slots": [
+    {
+     "cat": "intro_course",
+     "count": 1
+    }
+   ],
+   "recommended": false,
+   "must": [],
+   "refs": [
+    "ppt-14-1",
+    "broc-11-1",
+    "site-planner-1"
+   ],
+   "introMustByTrack": {
+    "xr": {
+     "courseId": "c_intro_prog",
+     "text": "사이트 이수 가이드(XR/공간컴퓨팅): 초급 교과형 1과목 (AI프로그래밍 필수)"
+    }
+   }
+  },
+  {
+   "id": "mid-1",
+   "level": "중급형",
+   "levelKey": "mid",
+   "modelNo": 1,
+   "title": "중급 교과형 3과목",
+   "short": "중급 교과형 3과목 — 1과목은 AI 스프린트 PBL 필수",
+   "slots": [
+    {
+     "cat": "mid_course",
+     "count": 3
+    }
+   ],
+   "recommended": false,
+   "must": [
+    "c_sprint"
+   ],
+   "refs": [
+    "ppt-14-1",
+    "ppt-14-3",
+    "broc-11-1"
+   ],
+   "siteMustByTrack": {
+    "cloud": [
+     "c_algo"
+    ]
+   }
+  },
+  {
+   "id": "mid-2",
+   "level": "중급형",
+   "levelKey": "mid",
+   "modelNo": 2,
+   "title": "중급 몰입형 1과목",
+   "short": "중급 몰입형 1과목 (3학점/135시수)",
+   "slots": [
+    {
+     "cat": "mid_immersion",
+     "count": 1
+    }
+   ],
+   "recommended": false,
+   "must": [],
+   "refs": [
+    "ppt-14-1",
+    "broc-11-1"
+   ]
+  },
+  {
+   "id": "adv-1",
+   "level": "고급형",
+   "levelKey": "adv",
+   "modelNo": 1,
+   "title": "초급 교과형 1 + 중급 몰입형 1 + 고급 몰입형 1",
+   "short": "초급 교과형 1 + 중급 몰입형 1 + 고급 몰입형 1 (추천)",
+   "slots": [
+    {
+     "cat": "intro_course",
+     "count": 1
+    },
+    {
+     "cat": "mid_immersion",
+     "count": 1
+    },
+    {
+     "cat": "adv_immersion",
+     "count": 1
+    }
+   ],
+   "recommended": true,
+   "must": [],
+   "refs": [
+    "ppt-14-2",
+    "broc-11-1"
+   ]
+  },
+  {
+   "id": "adv-2",
+   "level": "고급형",
+   "levelKey": "adv",
+   "modelNo": 2,
+   "title": "초급 교과형 1 + 고급 교과형 3 + 고급 몰입형 1",
+   "short": "초급 교과형 1 + 고급 교과형 3 + 고급 몰입형 1 (추천)",
+   "slots": [
+    {
+     "cat": "intro_course",
+     "count": 1
+    },
+    {
+     "cat": "adv_course",
+     "count": 3
+    },
+    {
+     "cat": "adv_immersion",
+     "count": 1
+    }
+   ],
+   "recommended": true,
+   "must": [],
+   "refs": [
+    "ppt-14-2",
+    "broc-11-1"
+   ]
+  },
+  {
+   "id": "adv-3",
+   "level": "고급형",
+   "levelKey": "adv",
+   "modelNo": 3,
+   "title": "초급 교과형 1 + 중급 교과형 3 + 고급 몰입형 1",
+   "short": "초급 교과형 1 + 중급 교과형 3 + 고급 몰입형 1 (추천)",
+   "slots": [
+    {
+     "cat": "intro_course",
+     "count": 1
+    },
+    {
+     "cat": "mid_course",
+     "count": 3
+    },
+    {
+     "cat": "adv_immersion",
+     "count": 1
+    }
+   ],
+   "recommended": true,
+   "must": [],
+   "refs": [
+    "ppt-14-2",
+    "broc-11-1"
+   ]
+  },
+  {
+   "id": "adv-4",
+   "level": "고급형",
+   "levelKey": "adv",
+   "modelNo": 4,
+   "title": "초급 교과형 1 + 중급 몰입형 1 + 고급 교과형 3",
+   "short": "초급 교과형 1 + 중급 몰입형 1 + 고급 교과형 3",
+   "slots": [
+    {
+     "cat": "intro_course",
+     "count": 1
+    },
+    {
+     "cat": "mid_immersion",
+     "count": 1
+    },
+    {
+     "cat": "adv_course",
+     "count": 3
+    }
+   ],
+   "recommended": false,
+   "must": [],
+   "refs": [
+    "ppt-14-2",
+    "broc-11-1"
+   ]
+  },
+  {
+   "id": "adv-5",
+   "level": "고급형",
+   "levelKey": "adv",
+   "modelNo": 5,
+   "title": "초급 교과형 1 + 중급 교과형 3 + 고급 교과형 3",
+   "short": "초급 교과형 1 + 중급 교과형 3 + 고급 교과형 3 — 중·고급 교과형 6과목 중 1과목은 교과형 PBL 필수",
+   "slots": [
+    {
+     "cat": "intro_course",
+     "count": 1
+    },
+    {
+     "cat": "mid_course",
+     "count": 3
+    },
+    {
+     "cat": "adv_course",
+     "count": 3
+    }
+   ],
+   "recommended": false,
+   "must": [],
+   "refs": [
+    "ppt-14-2",
+    "ppt-14-3",
+    "broc-11-1"
+   ],
+   "pblRule": {
+    "print": [
+     "c_sprint",
+     "c_iot",
+     "c_capstone"
+    ],
+    "site": {
+     "cloud": [
+      "c_emb",
+      "c_iot"
+     ],
+     "physical": [
+      "c_emb",
+      "c_iot"
+     ],
+     "genai": [
+      "c_capstone"
+     ],
+     "xr": [
+      "c_capstone"
+     ],
+     "security": [
+      "c_capstone"
+     ],
+     "industrial": [
+      "c_rl",
+      "c_smart",
+      "c_dl"
+     ]
+    }
+   }
+  }
+ ],
+ "discrepancies": [
+  {
+   "id": "d-mid1-cloud",
+   "topic": "중급형 이수조건1 필수 과목 (클라우드 AI)",
+   "tracks": [
+    "cloud"
+   ],
+   "models": [
+    "mid-1"
+   ],
+   "a": {
+    "label": "사업설명 PPT 14쪽 · 브로슈어 11쪽",
+    "text": "중급 교과형 3과목 중 1과목은 필수로 'AI 스프린트 PBL'을 수료해야 이수 인정.",
+    "refs": [
+     "ppt-14-3",
+     "broc-11-1"
+    ]
+   },
+   "b": {
+    "label": "접수 사이트 이수 가이드 (클라우드 AI, 2026-12-22)",
+    "text": "중급형 이수모델 1 — 중급 교과형 3과목 (컴퓨터알고리즘 필수) (AI 스프린트 PBL 中 택1 필수). 다른 트랙의 사이트 표기는 'AI 스프린트 PBL 필수'.",
+    "refs": [
+     "site-planner-3-cloud"
+    ]
+   },
+   "note": "사이트는 클라우드 AI에 한해 컴퓨터알고리즘도 필수로 표기합니다. BootCompass는 PPT·브로슈어 기준으로 판정하고 사이트 기준 판정을 함께 표시합니다."
+  },
+  {
+   "id": "d-adv5-pbl",
+   "topic": "고급형 이수조건5 교과형 PBL 요건",
+   "tracks": [
+    "cloud",
+    "physical",
+    "genai",
+    "xr",
+    "security",
+    "industrial"
+   ],
+   "models": [
+    "adv-5"
+   ],
+   "a": {
+    "label": "사업설명 PPT 14쪽 · 브로슈어 11쪽",
+    "text": "중·고급 교과형 6과목 중 1과목은 필수로 '교과형 PBL' 수료. [교과형 PBL]이란? AI 스프린트 PBL, 지능형IoT플랫폼, 캡스톤디자인 등.",
+    "refs": [
+     "ppt-14-3",
+     "broc-11-1"
+    ]
+   },
+   "b": {
+    "label": "접수 사이트 이수 가이드 (2026-12-22) 트랙별 표기",
+    "text": "클라우드·피지컬: 임베디드시스템설계및실험, 지능형IoT플랫폼 中 택1 필수 / 생성형·XR·AI융합보안: 캡스톤디자인 中 택1 필수 / 산업: 강화학습개론, 스마트제조, 딥러닝 中 택1 필수.",
+    "refs": [
+     "site-planner-3-cloud",
+     "site-planner-3-physical",
+     "site-planner-3-genai",
+     "site-planner-3-xr",
+     "site-planner-3-security",
+     "site-planner-3-industrial"
+    ]
+   },
+   "note": "같은 요건을 PPT·브로슈어는 '교과형 PBL 1과목', 사이트는 트랙별 특정 과목으로 다르게 표기합니다. 확정은 사업단 문의가 필요합니다."
+  },
+  {
+   "id": "d-milestone-date",
+   "topic": "마일스톤 배점표 적용 시점",
+   "tracks": "all",
+   "models": [],
+   "a": {
+    "label": "사업설명 PPT 19쪽",
+    "text": "★ 2026년 11월부터 적용",
+    "refs": [
+     "ppt-19-1"
+    ]
+   },
+   "b": {
+    "label": "브로슈어 13쪽",
+    "text": "★ 2027년 3월부터 적용",
+    "refs": [
+     "broc-13-1"
+    ]
+   },
+   "note": "적용 시점이 자료마다 다릅니다. 정확한 적용 시점은 사업단 공지·문의로 확인하세요."
+  },
+  {
+   "id": "d-conv-datapbl",
+   "topic": "융합 AI 몰입형 과목 (데이터분석 PBL)",
+   "tracks": [
+    "convergence"
+   ],
+   "models": [
+    "mid-2"
+   ],
+   "a": {
+    "label": "사업설명 PPT 13쪽 · 브로슈어 10쪽 (융합 AI)",
+    "text": "몰입형 중급형 — 딥러닝 PBL, 데이터분석 PBL.",
+    "refs": [
+     "ppt-13-2",
+     "broc-10-3"
+    ]
+   },
+   "b": {
+    "label": "접수 사이트 이수 가이드 (융합 AI, 2026-12-22)",
+    "text": "중급 몰입형 1개 — 딥러닝 PBL (데이터분석 PBL 미표시). 중급 교과형에 AI 스프린트 PBL 추가.",
+    "refs": [
+     "site-planner-3-convergence"
+    ]
+   },
+   "note": "데이터분석 PBL은 PPT·브로슈어에만 표기되어 있습니다. BootCompass는 두 자료의 합집합으로 계산하고 사이트 기준 결과를 함께 표시합니다."
+  },
+  {
+   "id": "d-xr-intro",
+   "topic": "XR/공간컴퓨팅 초급형 필수 과목",
+   "tracks": [
+    "xr"
+   ],
+   "models": [
+    "intro-1"
+   ],
+   "a": {
+    "label": "사업설명 PPT 14쪽 · 브로슈어 11쪽",
+    "text": "초급형 이수조건 — 초급 교과형 1과목.",
+    "refs": [
+     "ppt-14-1",
+     "broc-11-1"
+    ]
+   },
+   "b": {
+    "label": "접수 사이트 이수 가이드 (XR/공간컴퓨팅, 2026-12-22)",
+    "text": "초급형 이수모델1 — 초급 교과형 1과목 (AI프로그래밍 필수).",
+    "refs": [
+     "site-planner-3-xr"
+    ]
+   },
+   "note": "사이트는 XR/공간컴퓨팅 초급형에 AI프로그래밍을 필수로 표기합니다."
+  },
+  {
+   "id": "d-core-midimm",
+   "topic": "코어 AI 트랙 중급 몰입형 개설 여부",
+   "tracks": [
+    "cloud",
+    "physical",
+    "genai",
+    "xr",
+    "security"
+   ],
+   "models": [
+    "adv-1",
+    "adv-4"
+   ],
+   "a": {
+    "label": "접수 사이트 이수 가이드 유의사항",
+    "text": "코어 AI 트랙은 중급 몰입형 PBL이 미개설되어 있으므로 고급형 이수 계획은 모델 2·3·5를 기준으로 수립해야 합니다.",
+    "refs": [
+     "site-planner-2"
+    ]
+   },
+   "b": {
+    "label": "접수 사이트 이수 가이드 상세 교육과정",
+    "text": "코어 AI 트랙별 중급 몰입형 1개 — 딥러닝 PBL.",
+    "refs": [
+     "site-planner-3-cloud",
+     "site-planner-3-genai"
+    ]
+   },
+   "note": "같은 사이트 안에서도 '미개설' 안내와 '딥러닝 PBL(중급 몰입형)' 표기가 함께 있습니다. 모델 1·4는 중급 몰입형을 요구하므로 사업단 확인을 권장합니다."
+  },
+  {
+   "id": "d-winter-eligibility",
+   "topic": "겨울계절학기 몰입형 지원 자격 표기",
+   "tracks": "all",
+   "models": [],
+   "a": {
+    "label": "사업설명 PPT 16쪽·17쪽",
+    "text": "지원자격 정보컴퓨터공학부 3~4학년.",
+    "refs": [
+     "ppt-16-1",
+     "ppt-17-1"
+    ]
+   },
+   "b": {
+    "label": "브로슈어 9쪽",
+    "text": "지원 자격 정보컴퓨터공학부 3~4학년 재학생, PCC Lv.1 이상 합격자.",
+    "refs": [
+     "broc-9-1",
+     "broc-9-2"
+    ]
+   },
+   "note": "브로슈어가 PCC Lv.1 이상 합격자 조건을 추가로 표기합니다. 지원 전 사업단 공고를 확인하세요."
+  },
+  {
+   "id": "d-50pct",
+   "topic": "2026년 이전 수강 50% 규칙의 적용 방식",
+   "tracks": "all",
+   "models": "all",
+   "a": {
+    "label": "사업설명 PPT 14쪽 · 브로슈어 11쪽",
+    "text": "'2026년 이전' 수강한 교과목의 경우, 이수조건의 50% 이내로만 인정됩니다.",
+    "refs": [
+     "ppt-14-3",
+     "broc-11-1"
+    ]
+   },
+   "b": {
+    "label": "공식 자료",
+    "text": "적용 예시(과목 수 기준·시수 기준·내림 방식 등)는 공식 자료에 없음.",
+    "refs": []
+   },
+   "note": "BootCompass는 '요구 과목 수의 50%(내림)'로 해석해 계산합니다. 진단 결과에서 규칙 적용 전 달성률을 참고용으로 함께 볼 수 있습니다."
+  }
+ ],
+ "scholarships": {
+  "summary": "1인당 최대 200만원 수혜 가능 — 고급형 프로그램 최대 100만원, 중급형 프로그램 최대 50만원, 마일스톤 마일리지 장학금 최대 50만원, 참여기업 취업 시 '취업격려금'.",
+  "items": [
+   {
+    "id": "s_adv",
+    "label": "고급형 트랙 이수",
+    "amount": "최대 100만원",
+    "note": "트랙 이수 기준 충족 시 차등 지급 (PPT 16쪽·17쪽)",
+    "refs": [
+     "ppt-8-1",
+     "broc-12-1",
+     "ppt-16-1"
+    ]
+   },
+   {
+    "id": "s_mid",
+    "label": "중급형 트랙 이수",
+    "amount": "최대 50만원",
+    "note": "트랙 이수 기준 충족 시 차등 지급",
+    "refs": [
+     "ppt-8-1",
+     "broc-12-1"
+    ]
+   },
+   {
+    "id": "s_ms",
+    "label": "마일스톤 마일리지 장학금",
+    "amount": "최대 50만원",
+    "note": "총 장학금 예산 범위 내에서 지원자 수 및 개인별 누적 마일리지 점수 비율을 반영해 차등 지급 (PPT 18쪽)",
+    "refs": [
+     "ppt-8-1",
+     "ppt-18-1",
+     "broc-12-1"
+    ]
+   },
+   {
+    "id": "s_job",
+    "label": "참여기업 취업 시 '취업격려금'",
+    "amount": "자료에 금액 없음",
+    "note": "",
+    "refs": [
+     "ppt-8-1"
+    ]
+   }
+  ],
+  "notes": [
+   "※ 생활비 지원성 장학금 (PPT 8쪽·브로슈어 12쪽)",
+   "※ 동일 레벨 중복 수혜 불가 (예시: 중급 교과형 & 중급 몰입형) (PPT 8쪽·브로슈어 12쪽)",
+   "※ 부트캠프 이수 조건 달성 시 차등 지급 (브로슈어 12쪽)",
+   "※ 초급형 단독 이수에 대한 장학금은 공식 자료에 없음"
+  ],
+  "levelMax": {
+   "intro": {
+    "label": "해당 없음(공식 자료에 초급형 장학금 없음)",
+    "short": "없음"
+   },
+   "mid": {
+    "label": "최대 50만원",
+    "short": "50만원"
+   },
+   "adv": {
+    "label": "최대 100만원",
+    "short": "100만원"
+   }
+  },
+  "refs": [
+   "ppt-8-1",
+   "broc-12-1",
+   "ppt-18-1"
+  ]
+ },
+ "milestone": {
+  "title": "부트캠프 역량평가: 마일스톤 마일리지",
+  "audience": "부산대학교 인공지능(AI) 분야 첨단산업 인재양성 부트캠프 이수자 및 이수 예정자 (4학년 대상)",
+  "totalBase": 1000,
+  "indicators": [
+   {
+    "id": "i1",
+    "no": "지표01",
+    "name": "실전 AI 역량",
+    "percent": 45,
+    "subtotal": 450,
+    "refs": [
+     "ppt-18-1",
+     "ppt-19-2",
+     "broc-13-2"
+    ]
+   },
+   {
+    "id": "i2",
+    "no": "지표02",
+    "name": "교육모델 이수",
+    "percent": 20,
+    "subtotal": 200,
+    "refs": [
+     "ppt-18-1",
+     "ppt-19-3",
+     "broc-13-4"
+    ]
+   },
+   {
+    "id": "i3",
+    "no": "지표03",
+    "name": "취·창업 준비 역량",
+    "percent": 35,
+    "subtotal": 350,
+    "refs": [
+     "ppt-18-1",
+     "ppt-19-4",
+     "broc-13-3"
+    ]
+   },
+   {
+    "id": "i4",
+    "no": "지표04",
+    "name": "취·창업 (+가산점)",
+    "percent": 0,
+    "subtotal": 1000,
+    "refs": [
+     "ppt-18-1",
+     "ppt-19-5",
+     "broc-13-5"
+    ]
+   }
+  ],
+  "groups": [
+   {
+    "id": "g_pcc",
+    "indicator": "i1",
+    "name": "PCC 응시(PCCP Lv.1 이상)",
+    "ui": "choice",
+    "cap": 50,
+    "options": [
+     {
+      "value": "none",
+      "label": "해당 없음",
+      "points": 0
+     },
+     {
+      "value": "lv12",
+      "label": "Lv.1~Lv.2 합격 — 30점 · 1회",
+      "points": 30
+     },
+     {
+      "value": "lv3",
+      "label": "Lv.3 이상 합격 — 50점",
+      "points": 50
+     }
+    ],
+    "evidence": "성적표",
+    "designated": false,
+    "limitNote": "Lv.1~Lv.2 30점·1회 / Lv.3 이상 50점",
+    "refs": [
+     "ppt-19-2",
+     "broc-13-2"
+    ]
+   },
+   {
+    "id": "g_contest",
+    "indicator": "i1",
+    "name": "AI 관련 공모전/경진대회 및 해커톤 참여",
+    "ui": "counters",
+    "cap": 100,
+    "parts": [
+     {
+      "key": "award",
+      "label": "수상",
+      "points": 50,
+      "max": 2,
+      "unit": "회"
+     },
+     {
+      "key": "part",
+      "label": "참여",
+      "points": 30,
+      "max": 3,
+      "unit": "회"
+     }
+    ],
+    "evidence": "대회 포스터(공고문) 및 상장, 참여확인증",
+    "designated": false,
+    "limitNote": "수상 50점/회·2회 / 참여 30점/회·3회",
+    "refs": [
+     "ppt-19-2",
+     "broc-13-2"
+    ]
+   },
+   {
+    "id": "g_cert",
+    "indicator": "i1",
+    "name": "AI 관련 자격증 취득",
+    "ui": "counter",
+    "cap": 100,
+    "parts": [
+     {
+      "key": "n",
+      "label": "취득",
+      "points": 100,
+      "max": 1,
+      "unit": "건"
+     }
+    ],
+    "evidence": "자격증 사본",
+    "designated": false,
+    "limitNote": "100점/건·1건",
+    "refs": [
+     "ppt-19-2",
+     "broc-13-2"
+    ]
+   },
+   {
+    "id": "g_special",
+    "indicator": "i1",
+    "name": "[부트캠프 지정] AI 기술특강",
+    "ui": "counter",
+    "cap": 100,
+    "parts": [
+     {
+      "key": "n",
+      "label": "이수",
+      "points": 20,
+      "max": 5,
+      "unit": "건"
+     }
+    ],
+    "evidence": "비교과 이수증 제출",
+    "designated": true,
+    "limitNote": "20점(건)·5건",
+    "refs": [
+     "ppt-19-2",
+     "broc-13-2"
+    ]
+   },
+   {
+    "id": "g_research",
+    "indicator": "i1",
+    "name": "AI 관련 특허, 논문",
+    "ui": "counters",
+    "cap": 100,
+    "parts": [
+     {
+      "key": "patent",
+      "label": "특허 출원/등록",
+      "points": 100,
+      "max": 1,
+      "unit": "건"
+     },
+     {
+      "key": "paper",
+      "label": "논문 게재",
+      "points": 50,
+      "max": 2,
+      "unit": "건"
+     },
+     {
+      "key": "talk",
+      "label": "발표",
+      "points": 30,
+      "max": 3,
+      "unit": "건"
+     }
+    ],
+    "evidence": "특허출원 및 등록증, 논문 pdf, 게재 학술지 정보(1,2저자만 인정)",
+    "designated": false,
+    "limitNote": "특허 100점/건·1건 / 게재 50점/건·2건 / 발표 30점/건·3건",
+    "refs": [
+     "ppt-19-2",
+     "broc-13-2"
+    ]
+   },
+   {
+    "id": "g_adv_track",
+    "indicator": "i2",
+    "name": "[부트캠프 지정] 고급트랙 이수",
+    "ui": "choice",
+    "cap": 200,
+    "options": [
+     {
+      "value": "none",
+      "label": "해당 없음",
+      "points": 0
+     },
+     {
+      "value": "cond14",
+      "label": "이수조건1~4 — 200점(건)·1건",
+      "points": 200
+     },
+     {
+      "value": "cond5",
+      "label": "이수조건5 — 150점(건)",
+      "points": 150
+     }
+    ],
+    "evidence": "PNU AI Bootcamp 초/중/고급 이수증",
+    "designated": true,
+    "limitNote": "이수조건1~4 200점(건)·1건 / 이수조건5 150점(건)",
+    "refs": [
+     "ppt-19-3",
+     "broc-13-4"
+    ]
+   },
+   {
+    "id": "g_mid_track",
+    "indicator": "i2",
+    "name": "[부트캠프 지정] 중급트랙 이수",
+    "ui": "choice",
+    "cap": 150,
+    "options": [
+     {
+      "value": "none",
+      "label": "해당 없음",
+      "points": 0
+     },
+     {
+      "value": "imm",
+      "label": "몰입형 — 150점(건)",
+      "points": 150
+     },
+     {
+      "value": "course",
+      "label": "교과형 — 100점(건)",
+      "points": 100
+     }
+    ],
+    "evidence": "PNU AI Bootcamp 초/중/고급 이수증",
+    "designated": true,
+    "limitNote": "몰입형 150점(건) / 교과형 100점(건) · 1건",
+    "refs": [
+     "ppt-19-3",
+     "broc-13-4"
+    ]
+   },
+   {
+    "id": "g_intro_track",
+    "indicator": "i2",
+    "name": "[부트캠프 지정] 초급트랙 이수",
+    "ui": "choice",
+    "cap": 50,
+    "options": [
+     {
+      "value": "none",
+      "label": "해당 없음",
+      "points": 0
+     },
+     {
+      "value": "course",
+      "label": "교과형 — 50점(건)",
+      "points": 50
+     }
+    ],
+    "evidence": "PNU AI Bootcamp 초/중/고급 이수증",
+    "designated": true,
+    "limitNote": "교과형 50점(건)",
+    "refs": [
+     "ppt-19-3",
+     "broc-13-4"
+    ]
+   },
+   {
+    "id": "g_job",
+    "indicator": "i3",
+    "name": "취업·구직활동",
+    "ui": "counters",
+    "cap": 150,
+    "parts": [
+     {
+      "key": "apply",
+      "label": "지원서 제출",
+      "points": 10,
+      "max": 10,
+      "unit": "건"
+     },
+     {
+      "key": "pass",
+      "label": "서류합격 또는 2차전형 참여",
+      "points": 50,
+      "max": 2,
+      "unit": "건"
+     }
+    ],
+    "evidence": "지원서, 접수증 / 서류합격통보",
+    "designated": false,
+    "limitNote": "지원서 제출 10점/건·10건 / 서류합격 또는 2차전형 참여 50점/건·2건",
+    "refs": [
+     "ppt-19-4",
+     "broc-13-3"
+    ]
+   },
+   {
+    "id": "g_fair",
+    "indicator": "i3",
+    "name": "기업 채용설명회(채용부스) 참석 및 기업탐방",
+    "ui": "counter",
+    "cap": 40,
+    "parts": [
+     {
+      "key": "n",
+      "label": "참석·탐방",
+      "points": 20,
+      "max": 2,
+      "unit": "회"
+     }
+    ],
+    "evidence": "참가확인서 또는 지정양식",
+    "designated": false,
+    "limitNote": "20점/회·2회",
+    "refs": [
+     "ppt-19-4",
+     "broc-13-3"
+    ]
+   },
+   {
+    "id": "g_portfolio",
+    "indicator": "i3",
+    "name": "본인의 취업 포트폴리오 공개",
+    "ui": "counter",
+    "cap": 50,
+    "parts": [
+     {
+      "key": "n",
+      "label": "공개",
+      "points": 50,
+      "max": 1,
+      "unit": "건"
+     }
+    ],
+    "evidence": "Github 및 블로그(지정사이트), 깃허브 관련 증빙자료(별도 양식의 캡처 내용)",
+    "designated": false,
+    "limitNote": "50점/건·1건",
+    "refs": [
+     "ppt-19-4",
+     "broc-13-3"
+    ]
+   },
+   {
+    "id": "g_english",
+    "indicator": "i3",
+    "name": "공인영어성적",
+    "ui": "counter",
+    "cap": 10,
+    "parts": [
+     {
+      "key": "n",
+      "label": "기준 충족",
+      "points": 10,
+      "max": 1,
+      "unit": "건"
+     }
+    ],
+    "evidence": "성적표",
+    "designated": false,
+    "limitNote": "'TOEIC 기준 700점 이상' 또는 '오픽, TOEIC Speaking IM 2 이상', G-TELP Level2 65점 이상 → 10점(건)·1건",
+    "refs": [
+     "ppt-19-4",
+     "broc-13-3"
+    ]
+   },
+   {
+    "id": "g_intern",
+    "indicator": "i3",
+    "name": "기업현장실습(인턴십)",
+    "ui": "counter",
+    "cap": 50,
+    "parts": [
+     {
+      "key": "n",
+      "label": "이수",
+      "points": 50,
+      "max": 1,
+      "unit": "건"
+     }
+    ],
+    "evidence": "현장실습 종합보고서 및 성적증명서(해당 시)",
+    "designated": false,
+    "limitNote": "50점(건)·1건",
+    "refs": [
+     "ppt-19-4",
+     "broc-13-3"
+    ]
+   },
+   {
+    "id": "g_capstone",
+    "indicator": "i3",
+    "name": "산학협력프로젝트 참여",
+    "ui": "counter",
+    "cap": 50,
+    "parts": [
+     {
+      "key": "n",
+      "label": "참여",
+      "points": 50,
+      "max": 1,
+      "unit": "건"
+     }
+    ],
+    "evidence": "프로젝트 결과보고서(멘토 의견서 필수)",
+    "designated": false,
+    "limitNote": "50점(건)·1건",
+    "refs": [
+     "ppt-19-4",
+     "broc-13-3"
+    ]
+   },
+   {
+    "id": "g_club",
+    "indicator": "i3",
+    "name": "[부트캠프 지정] AI 스터디, 세미나, 및 취·창업 동아리",
+    "ui": "choice",
+    "cap": 50,
+    "options": [
+     {
+      "value": "none",
+      "label": "해당 없음",
+      "points": 0
+     },
+     {
+      "value": "leader",
+      "label": "리더 또는 팀장 — 50점(회)·1회",
+      "points": 50
+     },
+     {
+      "value": "member",
+      "label": "팀원 — 30점(회)·1회",
+      "points": 30
+     }
+    ],
+    "evidence": "활동보고(지정양식)",
+    "designated": true,
+    "limitNote": "리더 또는 팀장 50점(회)·1회 / 팀원 30점(회)·1회",
+    "refs": [
+     "ppt-19-4",
+     "broc-13-3"
+    ]
+   },
+   {
+    "id": "g_employ",
+    "indicator": "i4",
+    "name": "AI·SW 관련 기업 취업",
+    "ui": "choice",
+    "cap": 300,
+    "options": [
+     {
+      "value": "none",
+      "label": "해당 없음",
+      "points": 0
+     },
+     {
+      "value": "aisw",
+      "label": "AI·SW 관련 기업 취업 — 300점(건)",
+      "points": 300
+     },
+     {
+      "value": "general",
+      "label": "그 외 일반기업 취업 — 200점(건)",
+      "points": 200
+     }
+    ],
+    "evidence": "취업확인서",
+    "designated": false,
+    "limitNote": "1) AI·SW 관련 기업 취업 300점(건) 2) 그 외 일반기업 취업 200점(건) · 1건 · 300점 가산",
+    "refs": [
+     "ppt-19-5",
+     "broc-13-5"
+    ]
+   },
+   {
+    "id": "g_startup",
+    "indicator": "i4",
+    "name": "AI·SW 관련 창업",
+    "ui": "counter",
+    "cap": 300,
+    "parts": [
+     {
+      "key": "n",
+      "label": "창업",
+      "points": 300,
+      "max": 1,
+      "unit": "건"
+     }
+    ],
+    "evidence": "사업자등록증 — 1) 본인이 대표자인 경우: 사업자등록증, 4대사회보험 사업자 가입명부 2) 본인이 임원인 경우: 사업자등록증, 법인 등기부등본, 4대사회보험 사업자 가입명부",
+    "designated": false,
+    "limitNote": "300점(건)·1건 · 300점 가산",
+    "refs": [
+     "ppt-19-5",
+     "broc-13-5"
+    ]
+   },
+   {
+    "id": "g_startup_course",
+    "indicator": "i4",
+    "name": "창업 관련 교과/비교과",
+    "ui": "counter",
+    "cap": 150,
+    "parts": [
+     {
+      "key": "n",
+      "label": "이수·참가",
+      "points": 30,
+      "max": 5,
+      "unit": "건"
+     }
+    ],
+    "evidence": "교과/비교과 창업 관련 과목 성적 증명서 또는 창업관련 해커톤, 경진대회 참가확인증",
+    "designated": false,
+    "limitNote": "30점(건)·5건 · 150점 가산",
+    "refs": [
+     "ppt-19-5",
+     "broc-13-5"
+    ]
+   },
+   {
+    "id": "g_extracur",
+    "indicator": "i4",
+    "name": "[부트캠프 지정] AI·SW 관련 비교과 프로그램 참여(캠프, 특강 세미나 등)",
+    "ui": "counter",
+    "cap": 100,
+    "parts": [
+     {
+      "key": "n",
+      "label": "참여",
+      "points": 20,
+      "max": 5,
+      "unit": "건"
+     }
+    ],
+    "evidence": "비교과 이수증 제출 또는 참가확인서",
+    "designated": true,
+    "limitNote": "20점(건)·5건 · 100점 가산",
+    "refs": [
+     "ppt-19-5",
+     "broc-13-5"
+    ]
+   }
+  ],
+  "notes": [
+   {
+    "type": "freeze",
+    "text": "신청 절차 및 실적 인정 기간은 추후 공지 예정입니다.",
+    "refs": [
+     "ppt-18-1",
+     "broc-13-1"
+    ]
+   },
+   {
+    "type": "evidence",
+    "text": "★ AI융합교육원에서 운영하는 프로그램 참여 실적에 대해서는 증빙서류 제출을 면제함 ([부트캠프 지정] 항목).",
+    "refs": [
+     "ppt-19-1",
+     "broc-13-1"
+    ]
+   },
+   {
+    "type": "pay",
+    "text": "장학금 지급: 총 장학금 예산 범위 내에서 지원자 수 및 개인별 누적 마일리지 점수 비율을 반영하여 장학금 차등 지급.",
+    "refs": [
+     "ppt-18-1",
+     "broc-13-1"
+    ]
+   },
+   {
+    "type": "target",
+    "text": "대상: 부트캠프 이수자 및 이수 예정자 (4학년 대상).",
+    "refs": [
+     "ppt-18-1",
+     "broc-13-1"
+    ]
+   },
+   {
+    "type": "cap_note",
+    "text": "지표별 소계(실전 AI 450 + 교육모델 200 + 취·창업 350 = 1000)가 기본 배점이며, 지표04의 항목들은 '가산점'으로 표기되어 있습니다.",
+    "refs": [
+     "ppt-19-2",
+     "ppt-19-3",
+     "ppt-19-4",
+     "ppt-19-5"
+    ]
+   }
+  ]
+ },
+ "calendar": [
+  {
+   "id": "ev_gen_pre",
+   "summary": "생성형 AI PBL 사전교육",
+   "start": "2026-12-22T13:00:00",
+   "end": "2026-12-23T18:00:00",
+   "allDay": false,
+   "description": "2026학년도 겨울계절학기 생성형 AI PBL(고급 몰입형) 사전교육 2026.12.22~12.23 13:00~18:00 · 대면 · 정보컴퓨터공학부 3~4학년",
+   "location": "부산대학교 (대면)",
+   "refs": [
+    "ppt-16-1",
+    "broc-9-1"
+   ]
+  },
+  {
+   "id": "ev_gen_main",
+   "summary": "생성형 AI PBL 본교육 (2026.12.28~2027.01.21)",
+   "start": "2026-12-28",
+   "end": "2027-01-22",
+   "allDay": true,
+   "description": "2026학년도 겨울계절학기 생성형 AI PBL 본교육 — 2026.12.28(월)~2027.01.21(목), 대면. 성과공유회 2027.01.22(금).",
+   "location": "부산대학교 (대면)",
+   "refs": [
+    "ppt-16-1",
+    "broc-9-1"
+   ]
+  },
+  {
+   "id": "ev_ond_main",
+   "summary": "온디바이스 AI PBL 교육 (2026.12.29~2027.01.21)",
+   "start": "2026-12-29",
+   "end": "2027-01-22",
+   "allDay": true,
+   "description": "2026학년도 겨울계절학기 온디바이스 AI PBL 교육 — 2026.12.29(화)~2027.01.21(목), 대면.",
+   "location": "부산대학교 (대면)",
+   "refs": [
+    "ppt-17-1",
+    "broc-9-2"
+   ]
+  },
+  {
+   "id": "ev_ond_dli",
+   "summary": "온디바이스 AI PBL · NVIDIA DLI 워크숍/인증서 취득",
+   "start": "2027-01-07",
+   "end": "2027-01-09",
+   "allDay": true,
+   "description": "NVIDIA DLI 워크숍/인증서 취득 2027.01.07(목)~01.08(금).",
+   "location": "부산대학교",
+   "refs": [
+    "ppt-17-1",
+    "broc-9-2"
+   ]
+  },
+  {
+   "id": "ev_share",
+   "summary": "부트캠프 성과공유회",
+   "start": "2027-01-22",
+   "end": "2027-01-23",
+   "allDay": true,
+   "description": "2026학년도 겨울계절학기 성과공유회 2027.01.22(금).",
+   "location": "부산대학교",
+   "refs": [
+    "ppt-15-1",
+    "ppt-16-1"
+   ]
+  }
+ ],
+ "contacts": [
+  {
+   "team": "코어AI팀",
+   "scope": "클라우드AI, 피지컬AI, AI융합보안",
+   "phone": "051-510-3526",
+   "email": "lyj55@pusan.ac.kr"
+  },
+  {
+   "team": "코어AI팀",
+   "scope": "(클라우드AI, 피지컬AI, AI융합보안)",
+   "phone": "051-510-3540",
+   "email": "emjung@pusan.ac.kr"
+  },
+  {
+   "team": "융합AI팀",
+   "scope": "생성형AI, XR/공간컴퓨팅, 융합AI",
+   "phone": "051-510-3529",
+   "email": "da0227@pusan.ac.kr"
+  },
+  {
+   "team": "융합AI팀",
+   "scope": "(생성형AI, XR/공간컴퓨팅, 융합AI)",
+   "phone": "051-510-3596",
+   "email": "sajang@pusan.ac.kr"
+  },
+  {
+   "team": "산업AI팀 · 공모전 문의",
+   "scope": "산업AI, 공모전 문의",
+   "phone": "051-510-1526",
+   "email": "gahyun929@pusan.ac.kr"
+  },
+  {
+   "team": "산업AI팀",
+   "scope": "(산업AI, 공모전 문의)",
+   "phone": "051-510-3568",
+   "email": "sjhan@pusan.ac.kr"
+  },
+  {
+   "team": "산학협력",
+   "scope": "브로슈어 문의처",
+   "phone": "051-510-7217",
+   "email": "lhj9045@pusan.ac.kr",
+   "refs": [
+    "broc-14-2"
+   ]
+  }
+ ],
+ "ruleInterpretation": {
+  "oldCourseRule": {
+   "text": "사업 운영 전인 '2026년 이전' 수강한 교과목의 경우, 이수조건의 50% 이내로만 인정됩니다.",
+   "refs": [
+    "ppt-14-3",
+    "broc-11-1"
+   ],
+   "method": "요구 과목 수 N에 대해 2026년 이전 수강 과목은 최대 floor(N/2)과목까지만 반영 (예: 4과목 모델 → 최대 2과목, 3과목 모델 → 최대 1과목, 1과목 모델 → 최대 0과목)",
+   "caveat": "공식 자료에는 적용 예시가 없어 BootCompass가 정한 해석입니다. 정확한 적용은 사업단 문의(051-510-1526)로 확인하세요."
+  }
+ },
+ "prep": [
+  {
+   "courseId": "c_dl_pbl",
+   "docs": null,
+   "selection": {
+    "text": "PCC(코딩테스트) 점수와 지원서를 바탕으로 선발합니다. 비전공자나 PCC 점수가 없는 학생은 별도 코딩테스트로 파이썬 기초를 확인한 뒤 종합 평가합니다.",
+    "refs": [
+     "broc-10-4"
+    ]
+   },
+   "last": "2026-05-28 ~ 06-04",
+   "remind": "2027-05-21",
+   "refs": [
+    "site-list-1"
+   ]
+  },
+  {
+   "courseId": "c_sprint",
+   "docs": null,
+   "selection": null,
+   "last": "2026-05-28 ~ 06-04",
+   "remind": "2027-05-21",
+   "refs": [
+    "site-list-1"
+   ]
+  },
+  {
+   "courseId": "c_cloud_pbl",
+   "docs": null,
+   "selection": {
+    "text": "PCC(코딩테스트) 점수와 지원서를 바탕으로 선발합니다. 비전공자나 PCC 점수가 없는 학생은 별도 코딩테스트로 파이썬 기초를 확인한 뒤 종합 평가합니다.",
+    "refs": [
+     "broc-10-4"
+    ]
+   },
+   "last": "2026-05-19 ~ 05-24",
+   "remind": "2027-05-12",
+   "refs": [
+    "site-list-1"
+   ]
+  },
+  {
+   "courseId": "c_gen_pbl",
+   "docs": [
+    "참가신청서",
+    "활동계획서",
+    "PCC 성적 증명서",
+    "참가동의서"
+   ],
+   "selection": {
+    "text": "브로슈어에는 지원 자격이 'PCC Lv.1 이상 합격자'로 적혀 있습니다. 몰입형 공통 선발 안내에는 비전공자·PCC 점수 미보유자가 별도 코딩테스트를 본다고 되어 있어, 점수가 없다면 담당 팀에 먼저 확인하세요.",
+    "refs": [
+     "broc-9-1",
+     "broc-10-4"
+    ]
+   },
+   "last": "2026-10-14 ~ 11-08",
+   "remind": "2027-10-07",
+   "refs": [
+    "broc-9-1",
+    "ppt-16-1"
+   ]
+  },
+  {
+   "courseId": "c_ond_pbl",
+   "docs": [
+    "참가신청서",
+    "활동계획서",
+    "PCC 성적 증명서",
+    "참가동의서"
+   ],
+   "selection": {
+    "text": "브로슈어에는 지원 자격이 'PCC Lv.1 이상 합격자'로 적혀 있습니다. 몰입형 공통 선발 안내에는 비전공자·PCC 점수 미보유자가 별도 코딩테스트를 본다고 되어 있어, 점수가 없다면 담당 팀에 먼저 확인하세요.",
+    "refs": [
+     "broc-9-1",
+     "broc-10-4"
+    ]
+   },
+   "last": "2026-10-14 ~ 11-08",
+   "remind": "2027-10-07",
+   "refs": [
+    "broc-9-2",
+    "ppt-17-1"
+   ]
+  }
+ ]
+}

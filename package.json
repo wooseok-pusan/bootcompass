@@ -1,0 +1,31 @@
+{
+  "name": "bootcompass",
+  "private": true,
+  "version": "0.2.0",
+  "type": "module",
+  "description": "부트캠프 이수 나침반 (BootCompass) — PNU AI 부트캠프 이수·장학금·마일스톤을 공식 자료 근거와 함께 안내하는 프로토타입",
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "preview": "vite preview --host 127.0.0.1 --port 4173 --strictPort",
+    "verify": "node scripts/verify_qa.mjs && node scripts/verify_ai.mjs",
+    "screenshots": "node scripts/screenshots.mjs",
+    "eval": "node scripts/eval_open.mjs",
+    "eval:ai": "node --env-file=.env scripts/eval_open.mjs --ai"
+  },
+  "dependencies": {
+    "react": "^19.3.1",
+    "react-dom": "^19.3.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/vite": "^4.3.5",
+    "@vitejs/plugin-react": "^6.3.1",
+    "playwright": "^1.66.1",
+    "pretendard": "^1.3.9",
+    "tailwindcss": "^4.3.5",
+    "vite": "^8.4.5"
+  },
+  "engines": {
+    "node": ">=20.10"
+  }
+}
