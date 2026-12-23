@@ -1,6 +1,8 @@
-// BootCompass 화면 캡처 — vite preview 서버를 띄우고 Playwright(Chromium headless)로 찍는다.
-// 실행: npm run build && npm run screenshots
-// (환경에 Playwright 브라우저가 없으면 먼저 `npx playwright install chromium-headless-shell`)
+// BootCompass 화면 캡처 — Playwright(Chromium headless)로 찍는다.
+// 실행: npm run build && npm run screenshots          → vite preview(AI 없음)를 띄워 찍는다
+//       SHOT_URL=<배포 주소> npm run screenshots      → 배포 사이트(AI 켜짐)를 찍는다
+// (환경에 Playwright 브라우저가 없으면 `npx playwright install chromium-headless-shell`,
+//  또는 CHROME_PATH에 설치된 Chrome·Edge 경로를 넣는다)
 import { spawn } from 'node:child_process';
 import fs from 'node:fs';
 import path from 'node:path';
@@ -11,15 +13,21 @@ const __dirname = path.dirname(fileURLToPath(import.meta.url));
 const ROOT = path.resolve(__dirname, '..');
 const OUT = path.join(ROOT, 'screenshots');
 const PORT = 4173;
-const URL = `http://127.0.0.1:${PORT}/`;
+const REMOTE = (process.env.SHOT_URL || '').trim();
+const URL = REMOTE ? REMOTE.replace(/\/?$/, '/') : `http://127.0.0.1:${PORT}/`;
+// Gemini 무료 등급은 분당 요청 수가 적다. 질문 하나에 호출이 1~2회 들어가므로 배포 사이트를 찍을 때는 질문 사이를 띄운다.
+const GAP_MS = Number(process.env.SHOT_GAP_MS || (REMOTE ? 12000 : 0));
 
 fs.mkdirSync(OUT, { recursive: true });
 
-const server = spawn(process.execPath, [path.join(ROOT, 'node_modules/vite/bin/vite.js'), 'preview', '--host', '127.0.0.1', '--port', String(PORT), '--strictPort'], {
-  cwd: ROOT, stdio: ['ignore', 'pipe', 'pipe'],
-});
-server.stdout.on('data', (d) => process.stdout.write(`[preview] ${d}`));
-server.stderr.on('data', (d) => process.stderr.write(`[preview] ${d}`));
+let server = null;
+if (!REMOTE) {
+  server = spawn(process.execPath, [path.join(ROOT, 'node_modules/vite/bin/vite.js'), 'preview', '--host', '127.0.0.1', '--port', String(PORT), '--strictPort'], {
+    cwd: ROOT, stdio: ['ignore', 'pipe', 'pipe'],
+  });
+  server.stdout.on('data', (d) => process.stdout.write(`[preview] ${d}`));
+  server.stderr.on('data', (d) => process.stderr.write(`[preview] ${d}`));
+}
 
 async function waitForServer(timeoutMs = 30000) {
   const start = Date.now();
@@ -30,7 +38,7 @@ async function waitForServer(timeoutMs = 30000) {
     } catch (e) { /* 아직 준비 전 */ }
     await new Promise((r) => setTimeout(r, 250));
   }
-  throw new Error('vite preview server timeout');
+  throw new Error(REMOTE ? `${URL} 에 접속하지 못했습니다` : 'vite preview server timeout');
 }
 
 const shots = [];
@@ -56,22 +64,41 @@ try {
   page.on('console', (m) => { if (m.type() === 'error') console.error('[console]', m.text()); });
 
   const tab = (name) => page.getByRole('navigation', { name: '주요 메뉴', exact: true }).getByRole('button', { name, exact: true }).click();
+  // 배포 사이트에서는 /api/ask 응답의 ai 값(ok·fallback)을 기록해 화면이 실제 AI 답변인지 확인한다
+  const aiLog = [];
+  let lastAsk = 0;
+  const viaServer = async (label, trigger) => {
+    if (!REMOTE) return trigger();
+    const wait = lastAsk + GAP_MS - Date.now();
+    if (wait > 0) await page.waitForTimeout(wait);
+    lastAsk = Date.now();
+    const resP = page.waitForResponse((r) => r.url().includes('api/ask') && r.request().method() === 'POST', { timeout: 30000 }).catch(() => null);
+    await trigger();
+    const res = await resP;
+    const d = res ? await res.json().catch(() => null) : null;
+    aiLog.push({ label, ai: d?.ai ?? (res ? `HTTP ${res.status()}` : '요청 없음'), mode: d?.mode ?? '-' });
+  };
   const ask = async (q) => {
     const n = await page.locator('[data-turn-done]').count();
-    await page.getByLabel('질문 입력').fill(q);
-    await page.getByRole('button', { name: '질문', exact: true }).click();
+    await viaServer(q, async () => {
+      await page.getByLabel('질문 입력').fill(q);
+      await page.getByRole('button', { name: '질문', exact: true }).click();
+    });
     await page.waitForFunction((k) => document.querySelectorAll('[data-turn-done]').length > k, n);
   };
 
   // 01 첫 화면
   await page.goto(URL, { waitUntil: 'networkidle' });
   await page.evaluate(() => document.fonts.ready);
+  if (REMOTE) await page.waitForSelector('text=Google Gemini로 전송'); // AI가 켜진 상태의 안내 문구
   await page.waitForTimeout(300);
   await shot(page, '01-home-desktop.png');
 
   // 02 한 문장으로 상황 진단
-  await page.getByLabel('내 상황이나 질문').fill('전자공학과 3학년이고 2025년에 데이터마이닝 들었어. 이제 뭐 들어야 돼?');
-  await page.getByRole('button', { name: '확인하기' }).click();
+  await viaServer('첫 화면 진단', async () => {
+    await page.getByLabel('내 상황이나 질문').fill('전자공학과 3학년이고 2025년에 데이터마이닝 들었어. 이제 뭐 들어야 돼?');
+    await page.getByRole('button', { name: '확인하기' }).click();
+  });
   await page.waitForSelector('text=이렇게 이해했어요');
   await page.waitForTimeout(500);
   await shot(page, '02-plan-desktop.png');
@@ -160,10 +187,19 @@ try {
   await shot(page, '12-home-mobile.png', { fullPage: false });
 
   console.log(`\n완료: ${shots.length}장 → ${OUT}`);
+  if (REMOTE) {
+    console.log(`\n${URL} 의 답변 출처(ai):`);
+    for (const l of aiLog) console.log(`  ${l.ai === 'ok' ? 'ok      ' : `${l.ai}`.padEnd(8)} ${l.mode.padEnd(10)} ${l.label}`);
+    const notOk = aiLog.filter((l) => l.ai !== 'ok');
+    if (notOk.length) {
+      console.error(`AI가 아닌 답변 ${notOk.length}개(대체 답변 등)가 화면에 들어갔습니다. 잠시 뒤 다시 찍으세요.`);
+      process.exitCode = 1;
+    }
+  }
 } catch (e) {
   console.error('screenshots 실패:', e);
   process.exitCode = 1;
 } finally {
   if (browser) await browser.close();
-  server.kill('SIGTERM');
+  if (server) server.kill('SIGTERM');
 }

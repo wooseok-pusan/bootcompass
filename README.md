@@ -26,7 +26,7 @@ npm run dev            # http://127.0.0.1:5173
 | `npm run verify` | 규칙·질문 검증 70항목 + AI 안전장치 검증 17항목 |
 | `npm run eval` | 열린 질문 65개 채점(AI 없이) |
 | `npm run eval:ai` | 열린 질문 65개 채점(실제 AI, `.env` 필요) |
-| `npm run screenshots` | 화면 캡처(먼저 `npm run build`, 브라우저가 없으면 `npx playwright install chromium-headless-shell`) |
+| `npm run screenshots` | 화면 캡처. 기본은 로컬 미리보기(AI 없음, 먼저 `npm run build`). `SHOT_URL`에 배포 주소를 넣으면 배포 사이트를 찍고 답변마다 `ai` 값을 확인합니다. 브라우저가 없으면 `npx playwright install chromium-headless-shell`, 또는 `CHROME_PATH`에 설치된 Chrome 경로 |
 
 ```
 api/ask.js            질문 처리 API      api/_assistant.js  AI 흐름과 출력 검증
@@ -49,7 +49,7 @@ src/components/       화면               scripts/           검증·채점·�
 | 마일스톤 | 활동 체크 | 배점표 19항목 한도 적용 | 예상 점수, 증빙서류 | 신청 절차는 "추후 공지"로 표시 |
 | 사업단용 화면 | 답하지 못한 질문 | 비슷한 질문끼리 묶기 | 건수, FAQ 초안 복사, CSV, 자료 간 차이 8건 | 전체 목록은 열람 키 필요 |
 
-화면은 `screenshots/`에 있습니다. AI 키 없이 찍은 화면이므로 제출 전에 AI를 켜고 다시 찍으세요. 화면 속 학생 정보는 예시입니다.
+화면은 `screenshots/`에 있습니다. 2026-12-23에 배포 사이트(https://bootcompass-xkia.vercel.app, AI 켜짐)에서 찍었고, 화면에 들어간 질문 5개의 답이 모두 실제 AI 답변(`ai: ok`)인 것을 확인했습니다. 화면 속 학생 정보는 예시입니다.
 
 ---
 
@@ -193,7 +193,7 @@ src/components/       화면               scripts/           검증·채점·�
 2. Vercel에서 저장소를 불러오고 §6의 환경변수를 넣은 뒤 배포합니다.
 3. 시크릿 창에서 열어 질문 입력칸 아래에 "Google Gemini로 전송" 안내가 보이면 AI가 연결된 상태입니다.
 4. 비용이 넘지 않도록 Google 쪽 할당량을 제한하세요. 앱의 호출 제한(1분 20회)은 서버 인스턴스별이라 보조 수단입니다.
-5. Gemini 무료 등급은 분당 요청 수가 적습니다. 질문 하나에 호출이 1~2회 들어가므로, 여러 명이 동시에 쓰면 일부 답이 대체 답변(`fallback`)으로 바뀝니다. 심사 기간에는 유료 등급을 쓰는 것을 고려하세요.
+5. Gemini 무료 등급은 분당 요청 수가 적습니다. 질문 하나에 호출이 1~2회 들어가므로, 여러 명이 동시에 쓰면 일부 답이 대체 답변(`fallback`)으로 바뀝니다. 배포 사이트에서 화면을 찍을 때 질문 간격이 12초이면 5개 중 4개가 대체 답변이었고, 25초로 늘리자 5개 모두 AI 답변이었습니다. 심사 기간에는 유료 등급을 쓰는 것을 고려하세요.
 
 GitHub Pages 같은 정적 호스팅에서도 열리지만 AI 답변과 질문 모으기는 동작하지 않습니다.
 
